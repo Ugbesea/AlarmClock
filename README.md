@@ -17,7 +17,7 @@ The interface of our Alarm clock is designed to be simple, intuitive and efficie
 * Volume fade in and vibration starting only after completed fade in
 * Snooze for some time with one click or to a snooze to selected time with out time picker
 * Longclick to dismiss - prevents accidental alarm dismiss
-* Longclick on snooze button for adjustable snooze time with a convenient time picker
+* Longclick o n snooze button for adjustable snooze time with a convenient time picker
 
 # Open source
 The application code is branched from AOSP and is open source. Additional feature requests are appreciated! You can submit bugreports and feature requests by sending an email to developers!
